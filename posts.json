@@ -2,6 +2,28 @@
   "_comment": "News posts for /news. Newest first. body is a list of paragraphs; a paragraph starting with '## ' is a heading. Link games with {{slug}}.",
   "posts": [
     {
+      "slug": "pencil-pool-beginners-guide",
+      "title": "Pencil Pool for beginners: the ghost ball, soft shots and ball in hand",
+      "date": "2026-12-04",
+      "summary": "A plain guide to aiming, power and fouls in Pencil Pool, with the three habits that win more racks.",
+      "body": [
+        "{{pencil-pool}} is 8-ball with the rules trimmed to the ones that matter. One player sinks the blue balls and the other sinks the pink. Clear your seven, then sink the 8 to win the rack. You can play a friend on one phone, send an invite link and take turns whenever each of you has a minute, or practice against a bot on Easy, Medium or Hard. If you have never played pool, or have only ever hit the balls as hard as possible, this is where to start.",
+        "## Aim at the ghost ball, not the object ball",
+        "The most useful idea in pool is the ghost ball. Picture a straight line from the pocket through the middle of the ball you want to sink, and carry it on out the other side. Now imagine a second ball sitting on that line, touching your target on the side away from the pocket. That imaginary ball is where the cue ball has to arrive. Pencil Pool draws it for you: the dotted circle at the end of the aim line is the ghost ball. Line the circle up so it sits directly opposite the pocket and the shot is on.",
+        "The thinner the hit, the harder the shot. When the cue ball, your target and the pocket are close to a straight line, there is plenty of room for error. When you have to clip the very edge of a ball, a tiny mistake sends it wide. Given two possible shots, take the straighter one.",
+        "## Pull back less than you think",
+        "You shoot by touching the page behind the cue ball and pulling back, like a slingshot, while the bar shows your power. Most misses come from too much of it. A hard shot makes balls bounce out of the pocket jaws, sends the cue ball on a long trip toward a scratch, and scatters balls you were hoping to leave alone. Use enough power for the target ball to reach the pocket with a little to spare. On a keyboard, hold Shift with the arrow keys for fine aim.",
+        "## Think one shot ahead",
+        "Sinking a ball gives you another turn, so where the cue ball stops matters as much as the shot itself. Before you let go, look at the ball you plan to play next and ask whether this shot leaves a line to it. A softer shot often leaves the cue ball near the middle of the table, which is the best place to be.",
+        "The same thinking tells you which ball to play first. Find your awkward balls early: the ones stuck on a rail or hidden behind the other color. Deal with them while you still have other balls on the table to fall back on. Players who sink the easy ones first tend to reach their last ball with no way to hit it.",
+        "## Know the fouls",
+        "There are three ways to foul: sinking the cue ball, hitting the other player's color first, or hitting nothing at all. Each one gives your opponent ball in hand, which means they can drag the cue ball anywhere before shooting. That is a big advantage, so when no shot looks good, a gentle hit on one of your own balls is better than a wild attempt that might scratch.",
+        "When you are the one with ball in hand, do not just set up the nearest shot. Place the cue ball for a straight shot on your most awkward ball, or for a shot that leaves an easy second one.",
+        "## Respect the 8",
+        "Sinking the 8 before your seven are gone loses the rack on the spot, and so does scratching on the shot that sinks it. Keep the cue ball away from the 8 while you clear up, and play the final shot softly. If you enjoy the slingshot aiming, {{doodle-kick}} uses the same pull-back control for turn-based flick soccer."
+      ]
+    },
+    {
       "slug": "arcade-high-score-habits",
       "title": "Six habits that raise your score in the arcade games",
       "date": "2026-11-16",
