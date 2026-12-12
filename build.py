@@ -585,10 +585,15 @@ def detail(g):
         figure = (f'<figure><img src="{E(image["src"])}" alt="{E(image["alt"])}" '
                   f'width="{image["width"]}" height="{image["height"]}" loading="lazy">'
                   f'<figcaption>{E(image["caption"])}</figcaption></figure>')
-    paragraphs = "".join(f"<p>{E(x)}</p>" for x in g.get("about", []))
+    # Twins keep their walkthrough in "about" under guide_title. Games with a separate "guide"
+    # get that as the walkthrough, followed by a plain "About <name>" panel.
+    paragraphs = "".join(f"<p>{E(x)}</p>" for x in g.get("guide") or g.get("about", []))
     guide_layout = ' class="illustrated-guide"' if figure else ""
     about = (f'<section class="panel about" id="strategy"><h2>{guide_title}</h2>'
              f'<div{guide_layout}>{figure}<div>{paragraphs}</div></div></section>') if paragraphs else ""
+    if g.get("guide") and g.get("about"):
+        about += (f'<section class="panel about"><h2>About {E(g["name"])}</h2>'
+                  f'{"".join(f"<p>{E(x)}</p>" for x in g["about"])}</section>')
     jump_link = f'<a class="guide-jump" href="#strategy">{guide_title}</a>' if g.get("guide_title") else ""
     body = f'''<div class="wrap">
 <div class="crumbs"><a href="index.html">All games</a> / <a href="{GENRE_PAGES[g["genre"]]["slug"]}.html">{E(g["genre"])} games</a></div>

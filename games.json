@@ -98,6 +98,11 @@
       "about": [
         "Pencil Pool is 8-ball pool redrawn in a sketchbook, with coloured-pencil balls and a pencil for a cue.",
         "The bot tries out shots with the same physics you play with. On Hard it rarely misses, so Easy is the one to learn on."
+      ],
+      "guide_title": "Make ball in hand count",
+      "guide": [
+        "Say you are blue with three balls left and your opponent scratches. Ball in hand is the strongest turn in the game, so don't spend it on the easiest pot. Find the blue ball that is hardest to reach, such as one tucked against a rail behind a pink, and place the cue ball so that ball and its pocket sit on one straight line. Pull back only a short way: a soft shot drops the ball and leaves the cue ball near the middle of the table.",
+        "From the middle, the other two blues are usually simple, and each one you sink keeps you at the table. Before the last blue, look at where the 8 sits. Sinking the 8 early, or scratching while you sink it, loses the round. If the 8 has no clear pocket, play the last blue softly and leave the cue ball where the 8 becomes a straight shot."
       ]
     },
     {
@@ -138,6 +143,11 @@
       "about": [
         "Doodle Kick is a pool-style soccer game: instead of running about, you flick your players across the page and let the ball bounce.",
         "On Hard, the bot tries over a hundred different flicks before it picks one, so you'll need clever angles to beat it."
+      ],
+      "guide_title": "Defend first, then shoot",
+      "guide": [
+        "You get one flick per turn, so every shot at goal leaves your own net exactly as it stands. Before a long shot, count the players between the ball and your goal. If there are none, spend this turn sliding one player onto the line between the ball and your net. The turn isn't wasted: a player parked there blocks the straight shot and forces your opponent to try a bounce off the side line.",
+        "When you do shoot, aim a little off the ball's center instead of straight through it. A player that clips the side of the ball sends it away at an angle, which gets it past a defender standing directly in front. Own goals count for the other side, so avoid full-power flicks at a ball sitting near your own posts. The first to three goals wins, and the side that concedes takes the next kick-off."
       ]
     },
     {
@@ -179,7 +189,12 @@
         "Guess My Doodle is a draw-and-guess game made for a sketchbook. Every word is quick to draw and fun to get wrong, from cat and pizza to volcano and lighthouse.",
         "There are no accounts, names or chat. Only the friend you send the link to can see your drawings."
       ],
-      "play_modes": "MultiPlayer"
+      "play_modes": "MultiPlayer",
+      "guide_title": "Pick the word you can draw in three shapes",
+      "guide": [
+        "Each turn offers three words worth 10, 20 and 30 points, and a game is ten drawings, so a perfect team score is 300. The points only count if your friend guesses the word, so the 30-point word is the right pick only when you can see how to draw it. A quick test: can you draw it in three shapes? A lighthouse is a tall tower, a striped band and rays of light from the top. If nothing comes to mind, take the 20.",
+        "Your friend watches the drawing replay line by line in the order you made it, so the order matters. Draw the outline that names the thing first and add detail afterward. Switch pencils for the one feature that settles it, like yellow for the light. Letters and numbers aren't allowed, so let shape and color do the work."
+      ]
     },
     {
       "slug": "sketch-with-friends",
@@ -260,6 +275,11 @@
       "about": [
         "Sketchers is checkers, one of the oldest board games in the world, redrawn on a sketchbook page.",
         "On Hard, the bot looks several moves ahead, so you'll need to think carefully to beat it."
+      ],
+      "guide_title": "Use the forced jump to win two for one",
+      "guide": [
+        "Jumps are compulsory in Sketchers: if you can capture, you have to, and you keep jumping while another capture is available. That rule binds your opponent too, and most winning combinations are built on it. Offer one piece where it must be taken, and check where the capturing piece lands. If it lands on a square that lets you jump it and then a second piece in the same move, you have traded one piece for two.",
+        "Before any move, run the same check in reverse. Ask whether your move creates a jump for the other side, and if it does, follow the forced sequence to its end before you commit. Pieces on the side edges can't be jumped, which makes the edges safe but less useful, since an edge piece attacks along only one diagonal. Keep your back row in place until late, because an empty back row gives away kings."
       ]
     },
     {
@@ -299,6 +319,11 @@
       "about": [
         "Connect Sketch is a classic four-in-a-row drop game, drawn on a sketchbook page with coloured-pencil counters.",
         "On Hard, the bot looks ahead several moves and almost never misses a threat."
+      ],
+      "guide_title": "Look at the square under every threat",
+      "guide": [
+        "The frame is seven columns wide and six rows high, and a counter always falls to the lowest empty space. That means a winning square can only be played once the square beneath it is filled. When you have three in a row with an empty fourth square, look at what sits under that square. If it is empty, whoever plays there next hands the other player the space above.",
+        "Use this in both directions. Don't drop a counter directly under a square that would complete your opponent's four. If you hold a threat like this, leave that column alone and wait for your opponent to run out of other safe moves. Two threats stacked one above the other in the same column win outright: when the lower one is blocked, the blocking counter becomes the floor for the upper one. The center column takes part in the most lines, so open there."
       ]
     },
     {
@@ -338,6 +363,11 @@
       "about": [
         "Blot Sweeper is our take on minesweeper, the logic puzzle that came with computers for years. We swapped the bombs for ink blots, because a notebook doesn't explode, it just gets messy.",
         "Every page is random, and your first tap is always safe, so you never lose on a lucky guess."
+      ],
+      "guide_title": "Solve by counting before you guess",
+      "guide": [
+        "Most squares can be worked out by counting. Take a 1 whose only covered neighbor is a single square: that square is a blot, so flag it. Then look at every other number touching the flag. Any number whose count is already met by flags has no more blots around it, and all its remaining covered neighbors are safe to open. Working outward from one certain flag often clears a whole edge.",
+        "When single numbers run out, compare two neighbors. Suppose a 1 and a 2 sit side by side, and the 2 touches the same covered squares as the 1 plus one more. That extra square must be a blot, because the shared squares can hold only one. Hard hides 30 blots on a 10×13 page, nearly one square in four, so an occasional real guess is part of the game. Your first tap is always safe on every level."
       ]
     },
     {
@@ -377,6 +407,11 @@
       "about": [
         "Save the Doodle is hangman without the hanging. Instead of drawing a scary picture, the eraser rubs out a happy doodle, and your job is to save it.",
         "The words are grouped into clues like Animal, Food and At school, so every guess starts with a hint."
+      ],
+      "guide_title": "Make each wrong guess teach you something",
+      "guide": [
+        "On Easy you can miss seven letters before the doodle is gone, on Medium six and on Hard five, so a wrong guess costs more as the words get harder. Open with E and A. Whether they hit or miss, you learn the shape of the word: a five-letter word with no E or A almost certainly leans on O, I or U, and you can test those next.",
+        "After the vowels, use the clue before the alphabet. If the clue is Animal and the page shows _ O _ S E, the word is far more likely to be HORSE or MOUSE than anything else, so H, R and M are better guesses than a common letter like T. Each correct letter is written into every blank where it belongs, so a double letter costs nothing extra. Every doodle you save adds to your streak of words in a row."
       ]
     },
     {
@@ -417,6 +452,11 @@
       "about": [
         "Doodle Doku is sudoku with a sketchbook look. Every puzzle is made fresh when you start and checked to have exactly one answer.",
         "We count mistakes but never end the game for them, so you can learn a hard grid at your own pace or just play it relaxed."
+      ],
+      "guide_title": "Aim your three hints",
+      "guide": [
+        "You get three hints per puzzle, and what you select first decides what a hint does. Select an empty square and the hint fills in that square. With no empty square selected, it fills one chosen at random, which may be one you could have solved yourself. So when you are stuck, pick the square that would unlock the most: one whose row, column and box are each still more than half empty.",
+        "Before spending a hint, try two scans. First, take one number and go box by box asking where it can go; rows and columns that already hold it rule out most squares. Second, turn on notes and pencil in the candidates for a crowded box. If two squares in a box can each hold only the same two numbers, those numbers are spoken for, and you can remove them from the other squares in that box. Wrong entries turn orange and count as mistakes, but they never end the game."
       ]
     },
     {
@@ -457,6 +497,11 @@
       "about": [
         "Crayon Code is our version of the classic code-breaking game, often played with pegs, redrawn with a box of crayons.",
         "It's a great first logic puzzle: Easy is short and simple, and Hard, with repeated colours, will make grown-ups think too."
+      ],
+      "guide_title": "Crack Medium with a plan",
+      "guide": [
+        "On Medium the code is four different colors chosen from six crayons, and you have ten rows. Because repeats aren't allowed, your first guess already tells you a lot. Guess any four colors and count the dots, filled and open together. That total is how many of your four are in the code, and the two crayons you left out must supply the rest. Four dots means you have every color and only the order is left.",
+        "Next, change one thing at a time. Swap two crayons and check again: if the filled dots go up by two, both are now in place, and if they go down by two, both were right before. On Hard a color can appear more than once and there are only eight rows, so open with a row of two colors, such as red, red, blue, blue, to see how many reds and blues the code holds."
       ]
     },
     {
@@ -495,7 +540,12 @@
         "Tic-Tac-Doodle is tic-tac-toe, the game everyone has drawn in the margins of a notebook during a long lecture, redrawn in coloured pencil.",
         "It's a gentle first game against a computer for little ones on Easy, and a real puzzle on Hard, where the bot plays perfectly and the best you can do is a draw."
       ],
-      "online": true
+      "online": true,
+      "guide_title": "Open in a corner and build a fork",
+      "guide": [
+        "Between two careful players, tic-tac-toe is a draw, and the Hard bot plays perfectly, so a draw there is the best result on offer. Easy and Medium do slip, and the way to punish a slip is a fork: one mark that makes two lines of two at once. Open in a corner. If the reply lands anywhere except the center, you can win. Take a second corner so your opponent has to block, and your third mark can then threaten two lines together.",
+        "Defending is the same idea in reverse. If the other player opens in a corner, take the center, because every other reply loses to the fork above. If they open in the center, take a corner, not an edge. After that, block each line of two and the round ends level. Who goes first swaps every round, so you will play both sides of this."
+      ]
     },
     {
       "slug": "doodle-sos",
@@ -535,7 +585,12 @@
         "SOS has been played on scrap paper for a very long time. It looks simple, but it's a game of setting traps and dodging them.",
         "Our version uses a 6×6 sketchbook grid and draws each SOS in the scorer's coloured pencil, so you can see who earned what at a glance."
       ],
-      "online": true
+      "online": true,
+      "guide_title": "Check what your letter gives away",
+      "guide": [
+        "Every letter you write can finish an SOS for you or set one up for the other player, and scoring earns another turn, so one careless letter can cost several points in a row. Before you write, check around your square in all eight directions. An S is risky when it sits two squares from another S with an empty square between them, because an O there scores. An O is risky beside an S with an empty square on its far side.",
+        "Early on, the safest letters go where they can't join a line. An O in a corner can never be the middle of an SOS, and an O on an edge can only score along that edge. Late in the game, count the squares that give nothing away. If an odd number remain on your turn, you will write in the last of them and your opponent will have to open the first scoring chance."
+      ]
     },
     {
       "slug": "box-doodles",
@@ -574,7 +629,12 @@
         "Dots and boxes has been a favourite pencil game since the 1800s. It starts slow and calm, and ends with long chains of boxes changing hands.",
         "On Hard, the bot takes every box it can and always gives away as little as possible, so you'll have to plan ahead to beat it."
       ],
-      "online": true
+      "online": true,
+      "guide_title": "Give up two boxes to keep the lead",
+      "guide": [
+        "The first half of a round is about not drawing the third side of any box. Once no safe line is left, the page has split into chains of boxes, and someone has to open one. Open the shortest: a chain of two costs you two boxes, while a chain of six costs six. There are 25 boxes, so 13 wins the round.",
+        "The stronger idea comes when you are collecting a chain your opponent opened. You don't have to take every box. Take all but the last two, then draw the line at the far end of the chain, so those two boxes are left as a pair that one line will close. Your opponent collects both, but then has to draw again, and the only lines left open the next chain for you. Giving up two boxes this way pays off whenever the chains still to come are worth more than two."
+      ]
     },
     {
       "slug": "paper-boats",
@@ -614,6 +674,11 @@
       "about": [
         "Paper Boats is our take on the classic grid guessing game, with folded paper boats on a sketchbook page instead of anything scary. Hits are pencil X's and misses are splashes.",
         "The bot gets cleverer with each level: on Easy it mostly guesses, on Medium it hunts around its hits, and on Hard it works out where boats could still be hiding."
+      ],
+      "guide_title": "Search every other square, then finish the line",
+      "guide": [
+        "Four boats hide on each 8×8 page: one of four squares, two of three and one of two, twelve squares in all. Because the smallest boat covers two squares in a row, a checkerboard search can't miss it. Tap only every other square and every boat must sit on at least one of them, which cuts the page from 64 squares to 32. Once the Little boat is found, you can leave two squares between guesses, because nothing left is shorter than three.",
+        "After a hit, try the squares beside it. A second hit shows which way the boat lies, so keep going along that line, and turn back the other way if it hasn't floated off yet. Boats never touch, even at the corners, so every square around a found boat is empty and not worth a guess. When you hide your own, tap Shuffle until the layout has no obvious pattern, such as all four boats along the edges."
       ]
     },
     {
@@ -1085,6 +1150,11 @@
       "about": [
         "Paper Plane Dash is an original Sketchpad Arcade game, not a twin of anything on our sister site. Your paper airplane flies down the inside of a round tube drawn on black construction paper, and you touch the side of the tube you want to be on. The plane rolls round to it the short way, belly to the wall, dodging crumpled paper balls, erasers, rulers and ink blots.",
         "Every plane you can unlock is a real fold you could make at a desk, from the Basic Glider and Bulldog Dart to the Nakamura Lock, Harrier, Hammerhead and Delta Wing. Stars unlock them, rings and Dart Mode keep a good run exciting, and every 600 metres turns to a faster sector page."
+      ],
+      "guide_title": "Fly for stars as well as distance",
+      "guide": [
+        "Stars do two jobs. Within a run, every ten stars charge Dart Mode. Across runs, they add to a saved total that unlocks new folds: the Basic Glider at 100 stars, the Bulldog Dart at 250, the Nakamura Lock at 450 and on up to the Delta Wing at 3,000. Stars are banked even when a run ends early, so a short run spent following star lines still counts.",
+        "The plane always rolls to the spot you touch by the shorter way round the tube, which makes the point directly opposite the slowest place to reach. Watch the far end of the tube and start moving while an obstacle is still small, so a quarter turn is enough. Each sector page lasts 600 meters, and the next one is faster. A boost makes the plane invincible and smashes rings for 50 points each, so during a boost steer into the rings instead of threading their gaps."
       ]
     },
     {
