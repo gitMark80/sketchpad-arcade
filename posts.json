@@ -2,6 +2,36 @@
   "_comment": "News posts for /news. Newest first. body is a list of paragraphs; a paragraph starting with '## ' is a heading. Link games with {{slug}}.",
   "posts": [
     {
+      "slug": "dots-and-boxes-strategy",
+      "title": "How to win at dots and boxes: chains, sacrifices and the two-box trick",
+      "date": "2026-12-12",
+      "summary": "Dots and boxes looks like luck until you learn to count chains. A plain guide to the endgame trick that decides most games, with the numbers worked out.",
+      "body": [
+        "Dots and boxes takes one minute to learn. Players take turns drawing a line between two neighboring dots, the fourth side of a box claims it, and claiming a box earns another line. Most people play it for years as a game of patience: avoid giving anything away for as long as possible, then hope the other player cracks first. There is more to it than that, and nearly all of it comes down to one idea about chains. This guide uses the board in {{box-doodles}}, which has 36 dots and 25 boxes, but everything here works on paper too.",
+        "## The game has two halves",
+        "In the first half, both players draw lines that give nothing away. The rule of thumb is simple: never draw the third side of a box, because the other player will draw the fourth. Sooner or later every remaining line is a third side, and the second half begins. By then the page has divided itself into chains, which are runs of boxes joined end to end so that taking one opens the next. Whoever has to draw the first line of the second half must open a chain for the opponent.",
+        "Beginners think the goal is to avoid being that player. Strong players know something better: it matters less who opens the first chain than who is in control when the long chains are opened.",
+        "## Short chains and long chains",
+        "A chain of one or two boxes is short. A chain of three or more is long, and the difference is not just size. When you are forced to open something, open the shortest chain on the page, since a single box costs one point and a chain of seven costs seven.",
+        "There is a detail worth knowing about two-box chains. You can open one by drawing either an end line or the line between the two boxes. Draw the middle line. That turns the pair into two separate boxes, each needing its own final line, and it takes away the option described in the next section.",
+        "## The two-box trick",
+        "Suppose your opponent opens a long chain. The natural move is to take every box in it. The trouble is that each box you take gives you another line, and when the chain is finished you still have to draw one more. If only chains are left, that last line opens the next chain for your opponent.",
+        "So don't take them all. Take every box except the last two, then draw the line at the far end of the chain instead of the line between those two boxes. The two boxes are now a closed pair that a single line will finish. Your opponent draws that line and scores two, and then has to draw again, which means opening the next chain for you. You gave up two boxes and kept control of the page.",
+        "## The arithmetic",
+        "Here is why that trade pays. Imagine three chains remain, of three, four and six boxes, and your opponent has to open one. They open the three.",
+        "If you take everything each time, you score three and must open the four-box chain. A good opponent takes two of those, hands you the last two and lets you open the six. You finish with five boxes and they finish with eight.",
+        "If you use the trick, you take one box from the first chain and leave two. Your opponent takes those and opens the four. You take two and leave two. They take those and open the six, and you take all six, because there is nothing left to stay in control of. You finish with nine boxes and they finish with four. The page was the same and the opening move was the same; only the decision about the last two boxes changed.",
+        "This is also why chains of three or more are the ones that count. With three boxes you can take one and still hand back two. With two boxes, declining means taking nothing at all.",
+        "## Getting control in the first place",
+        "If control decides the ending, the first half of the game is really a contest over who will have it. Experienced players use a counting rule for this. On the Box Doodles board, the player who draws the very first line does best when the page ends up with an even number of long chains, and the other player wants an odd number. The reason is that each chain handed back adds one extra turn to the game, and the total number of turns decides who draws last.",
+        "You can't dictate the number of chains, but you can nudge it. A line drawn through the middle of an open area splits one future chain into two. A line that joins two short runs makes one long chain out of them. An early sacrifice of a single box also shifts things, because the player who takes it has to draw again and uses up one of the safe lines. Treat the rule as a guide, not a guarantee: sacrifices and loops both change the count.",
+        "## Watch out for loops",
+        "A loop is a ring of boxes with no ends, such as four boxes around a single dot. Loops are worse for the player in control, because the trick costs more. To hand back a loop and keep control you have to leave four boxes, not two, since the first line into a loop opens it in two directions. If you are behind and can't win the chain count, steering the page toward loops is the best way to claw boxes back.",
+        "## Practice",
+        "Play a few rounds of Box Doodles against the Easy bot and ignore the score. Just practice spotting the moment the safe lines run out, counting the chains, and leaving two boxes behind. Once that feels natural, move up a level. The same habit of checking what a move gives away before you make it carries over to {{doodle-sos}}, where one careless letter can hand over a run of points."
+      ]
+    },
+    {
       "slug": "arcade-high-score-habits",
       "title": "Six habits that raise your score in the arcade games",
       "date": "2026-11-16",
